@@ -22,5 +22,4 @@ some commands to run
 ### Third Section Header3
 * bullet point 1
 * bullet point 2
-
-`Test message`
+`Using the code option`
