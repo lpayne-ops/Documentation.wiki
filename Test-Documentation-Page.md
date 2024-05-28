@@ -25,8 +25,4 @@ some commands to run
 
 And we can Hightlight some text
 Sun is SHINING today
-$${\color{red}Red}$$ red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
+$${\color{red}Red}$$
