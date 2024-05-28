@@ -25,4 +25,4 @@ some commands to run
 
 And we can Hightlight some text
 Sun is SHINING today
-$${\color{red}Red}$$
+$${\color{red}**RED**}$$
