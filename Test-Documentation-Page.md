@@ -5,7 +5,7 @@ Testing formatting and inserting objects links...etc!
 
 1. Task 1 test foo bar foo bar.
 2. Task 2 test bar foo bar foo 
-3. Task 3 lots of info....
+3. _Task 3 lots of info...._
 4. Test link to [BBC](https://www.bbc.co.uk/news)
 5. Test an insert to a screenshot...
 
@@ -21,7 +21,7 @@ some commands to run
 
 ### Third Section Header3
 * bullet point 1
-* bullet point 2
+* **bullet point 2**
 `Using the code option`
 
 
