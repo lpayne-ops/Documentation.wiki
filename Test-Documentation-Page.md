@@ -25,7 +25,7 @@ some commands to run
 
 And we can Hightlight some text
 Sun is SHINING today
-- text in red
+$${\color{red}Red}$$ red
 + text in green
 ! text in orange
 # text in gray
