@@ -23,3 +23,5 @@ some commands to run
 * bullet point 1
 * bullet point 2
 `Using the code option`
+
+Hi here is some text <span style="color: red">this is red</span>.
