@@ -21,6 +21,12 @@ some commands to run
 
 ### Third Section Header3
 * bullet point 1
-bullet point 2
+* bullet point 2
 
-
+And we can Hightlight some text
+Sun is SHINING today
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
