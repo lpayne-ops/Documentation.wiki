@@ -25,4 +25,5 @@ some commands to run
 
 And we can Hightlight some text
 Sun is SHINING today
+$${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}{github}}$$
 $${\color{red}RED}$$
