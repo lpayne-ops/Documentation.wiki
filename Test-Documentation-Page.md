@@ -24,6 +24,6 @@ some commands to run
 * bullet point 2
 `Using the code option`
 
-````diff
+
 + Green Text
 - Red Text
