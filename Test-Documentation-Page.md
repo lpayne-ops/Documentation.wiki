@@ -23,11 +23,4 @@ some commands to run
 * bullet point 1
 * bullet point 2
 
-And we can Hightlight some text
-Sun is SHINING today
-$${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}{github}}$$
-***
-`test`
-$${\color{red}RED}$$
-
-***
+`Test message`
